@@ -1,5 +1,5 @@
 # Hello I'm Nick! <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" height="28px" alt="hi">
-It's nice to meet you! I'm Nicholas Caro Lopez, and I'm 3rd year Computer Science student @ Toronto Metropolitan University working towards a future career in Software Engineering. In the past I have worked as a Software Developer Intern @ Dayforce and as a Software Engineer @ Laboratory for Translational Medicine, TMU. I enjoy solving complex problems and learning more about any technologies through my work experience and coding projects. 
+It's nice to meet you! I'm Nicholas Caro Lopez, and I'm 4th year Computer Science student @ Toronto Metropolitan University working towards a future career in Software Engineering. In the past I have worked as a Software Developer Intern @ Dayforce and as a Software Engineer @ Laboratory for Translational Medicine, TMU. I enjoy solving complex problems and learning more about any technologies through my work experience and coding projects. 
 
 # 💻 Tech Stack:
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
